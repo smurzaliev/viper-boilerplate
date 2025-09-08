@@ -1,0 +1,4 @@
+XCC_BUNDLE_NAME = Dev App
+XCC_CONFIG_PATH = Dev/Config.plist
+XCC_DISPLAY_NAME = Dev App
+XCC_FIREBASE_CONFIG_PATH = Dev/GoogleService-Info.plist

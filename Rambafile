@@ -1,0 +1,32 @@
+### Headers settings
+company: Bookit
+
+### Xcode project settings
+project_name: Bookit
+xcodeproj_path: Bookit.xcodeproj
+
+### Code generation settings section
+# The main project target name
+project_target: Bookit
+
+# The file path for new modules
+project_file_path: /Bookit/Modules/
+
+# The Xcode group path to new modules
+project_group_path: /Bookit/Modules/
+
+### Tests generation settings section
+# The tests target name
+test_target: BookitTests
+
+# The file path for new tests
+test_file_path: /BookitTests/Modules
+
+# The Xcode group path to new tests
+test_group_path: /BookitTests/Modules
+
+### Templates
+templates:
+- {name: viper, local: 'viper_generamba_template'}
+#- {name: remote_template_name, git: 'https://github.com/igrekde/remote_template'}
+#- {name: catalog_template_name}

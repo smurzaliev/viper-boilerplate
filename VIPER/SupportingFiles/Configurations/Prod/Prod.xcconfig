@@ -1,0 +1,4 @@
+XCC_BUNDLE_NAME = Prod App
+XCC_CONFIG_PATH = Prod/Config.plist
+XCC_DISPLAY_NAME = Prod App
+XCC_FIREBASE_CONFIG_PATH = Prod/GoogleService-Info.plist
